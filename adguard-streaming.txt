@@ -1,5 +1,4 @@
-# This blocklist helps Adguard admin restrict access to streaming services.
-# Curated from sources online.
+# This blocklist helps AdGuard admin restrict access to streaming services.
 
 #disney
 ||disney-plus.net^
@@ -74,3 +73,12 @@
 ||nuvioapp.space^
 ||v3-cinemeta.strem.io^
 ||real-debrid.com^
+
+#NPO Start & NOS
+||npo.nl^
+||npoplus.nl^
+||npostart.nl^
+||npoplayer.nl^
+||npostreaming.nl^
+||omroep.nl^
+||nos.nl^
