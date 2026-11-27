@@ -57,13 +57,13 @@
 ||hivebedrock.network^
 ||playhive.com^
 
-# Current custom servers (not sure if still active)
+#Current custom servers (not sure if still active)
 ||donutsmp.net^
 ||bagelsmp.net^
 ||redishsmp.net^
-# *smp.net^
+#*smp.net^
 ||bagelsmp.com^
-# *smp.com^
+#*smp.com^
 ||freshsmp.fun^
 ||pika-network.net^
 ||mcpvp.club^
