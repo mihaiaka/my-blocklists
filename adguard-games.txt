@@ -108,10 +108,10 @@
 ||ssl-lvlt.cdn.ea.com^
 
 #Battle.net
-||battle.net^
-||blizzard.com^
-||blz-contentstack.com^
-||blzddist1-a.akamaihd.net^
-||blzddistkr1-a.akamaihd.net^
-||bnetproduct-a.akamaihd.net^
-||blzstatic.cn^
+#||battle.net^
+#||blizzard.com^
+#||blz-contentstack.com^
+#||blzddist1-a.akamaihd.net^
+#||blzddistkr1-a.akamaihd.net^
+#||bnetproduct-a.akamaihd.net^
+#||blzstatic.cn^
