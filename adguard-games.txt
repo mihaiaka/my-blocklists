@@ -115,3 +115,10 @@
 #||blzddistkr1-a.akamaihd.net^
 #||bnetproduct-a.akamaihd.net^
 #||blzstatic.cn^
+
+#Google Doodle Games
+||doodles.google^
+||doodles.google.com^
+||doodlecricket.github.io^
+||sites.google.com/site/populardoodlegames^
+||sites.google.com/site/semuablogkuyo^
